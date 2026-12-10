@@ -22,7 +22,7 @@
     "web-vitals": "^4.2.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
+    "@babel/core": "^8.1.5",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-react": "^7.29.17",
     "@eslint/js": "^9.17.0",
