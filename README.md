@@ -107,4 +107,4 @@ Ver `docs/guia-pruebas-usabilidad.md` (perfiles diversos, guion de tareas, cuest
 
 ## Autor
 
-`[Tu nombre y apellidos]` · IDAT · Desarrollo de Front-end y Back-end
+Quispe Díaz, Elias Josué · IDAT · Desarrollo de Front-end y Back-end
