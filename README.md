@@ -5,7 +5,7 @@ Aplicación web para gestionar las reservas de un restaurante (demo: **Sabor And
 Proyecto de IDAT (evaluación final) · desarrollo individual · React 18 + JSX + Hooks.
 
 - Prototipo en Figma: https://www.figma.com/design/LB2XSCtwreiJq6QdF1wyT0/MesaLista-%E2%80%93-Wireframes-y-prototipo-interactivo?node-id=5-2&t=rgJzgaBZfc4l40ER-1
-- Repositorio: `PEGAR_AQUÍ_EL_ENLACE_DE_GITHUB`
+- Repositorio: https://github.com/qelias862-rgb/mesalista-reservas
 
 ## Requisitos
 
