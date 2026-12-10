@@ -45,6 +45,8 @@ describe('<ReservationForm />', () => {
   });
 
   it('envía los valores elegidos y confirma la mesa disponible', async () => {
+        // Sin reservas de ejemplo: el resultado no debe depender del día en que se ejecute.
+    window.localStorage.setItem(STORAGE_KEY, '[]');
     const { onSubmit, user } = setup();
     await user.click(screen.getByRole('radio', { name: /13:00/ }));
     expect(screen.getByText(/Hay mesa a las 13:00/)).toBeInTheDocument();
