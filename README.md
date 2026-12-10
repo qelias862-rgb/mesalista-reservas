@@ -108,3 +108,7 @@ Ver `docs/guia-pruebas-usabilidad.md` (perfiles diversos, guion de tareas, cuest
 ## Autor
 
 Quispe Díaz, Elias Josué · IDAT · Desarrollo de Front-end y Back-end
+
+## App
+
+Aplicación publicada: https://qelias862-rgb.github.io/mesalista-reservas/
